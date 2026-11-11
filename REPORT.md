@@ -51,6 +51,7 @@ Segue o modelo `templates/REPORT.md` do [A11Y.md](https://github.com/fecarrico/A
 
 - [x] O GIF animado de `projeto-especificacao` só aparece quando a pessoa abre "Ver animação", e para quando a seção é fechada (SC 2.2.2).
 - [x] Animações e transições desligadas com `prefers-reduced-motion: reduce`.
+- [x] Entrada suave ao rolar (`assets/site.js`): opacidade e deslocamento de 16px por 0,5s, uma única vez por elemento. Não roda com `prefers-reduced-motion: reduce` nem com "Pausar animações" do painel de preferências, e sem JavaScript nada fica escondido (SC 2.3.3). Verificado por script: com movimento reduzido nenhum elemento é escondido, e o foco do teclado nunca cai em conteúdo ainda invisível.
 - [x] Não há vídeo, áudio nem conteúdo que pisca.
 
 ## 6. Carga cognitiva
