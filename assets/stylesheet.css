@@ -403,6 +403,15 @@ a:hover {
   text-align: center;
 }
 
+/* Foto da página Sobre */
+.portrait {
+  width: clamp(14rem, 32vw, 22rem);
+}
+
+.portrait img {
+  border-radius: 14px;
+}
+
 /* ── Cabeçalho das páginas internas ── */
 .page-head {
   display: grid;
@@ -788,6 +797,10 @@ figcaption {
 
   .sign p {
     text-align: start;
+  }
+
+  .portrait {
+    width: 100%;
   }
 
   .talks li {
