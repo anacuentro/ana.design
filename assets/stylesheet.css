@@ -248,7 +248,7 @@ a:hover {
 .nav-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.5rem;
+  gap: 0.25rem 0.9rem;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -260,15 +260,36 @@ a:hover {
   justify-content: center;
   min-width: var(--target);
   min-height: var(--target);
+  padding: 0 0.35rem;
   font-family: var(--font-display);
   font-size: var(--text-small);
   font-weight: 500;
+  text-decoration: none;
 }
 
-/* Página atual: sublinhado grosso e negrito, em vez de depender só da cor */
+/* Ao passar o mouse ou focar: sublinhado leve com fundo amarelo */
+.nav-list a:hover,
+.nav-list a:focus-visible {
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.35em;
+}
+
+/* Página atual: a única com sublinhado forte, além do negrito */
 .nav-list a[aria-current="page"] {
   font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
   text-decoration-thickness: 0.22em;
+  text-underline-offset: 0.35em;
+}
+
+.nav-list a[aria-current="page"]:hover,
+.nav-list a[aria-current="page"]:focus-visible {
+  text-decoration-color: currentColor;
 }
 
 .spec-toggle {
