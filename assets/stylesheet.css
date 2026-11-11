@@ -1,135 +1,459 @@
+/*
+ * ana.design — folha de estilo
+ * Perfil de conformidade: Shield (WCAG 2.2 AAA), conforme A11Y.md
+ * https://github.com/fecarrico/A11Y.md/blob/main/docs/pt-BR/A11Y.md
+ *
+ * Contrastes (texto normal precisa de 7:1 no AAA):
+ *   Claro  — texto #424242 / fundo #fdfbfb: 9,75:1 · azul #0A4A9E: 8,19:1 · roxo #6A0FA8: 9,07:1
+ *            texto / amarelo #FFF4A3: 8,96:1 · azul / amarelo: 7,53:1 · texto / superfície #ECEAE6: 8,36:1
+ *   Escuro — texto #F2F0EA / fundo #16181C: 15,6:1 · azul #9EC5FF: 10,06:1 · roxo #D4B8F5: 10,13:1 (7,87:1 na superfície)
+ *            texto escuro #16181C / amarelo: 15,84:1 · texto / superfície #2A2D33: 12,11:1
+ */
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@500;700&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
 :root {
-  --gray: #424242;
-  --gray-opac: #4242423d;
-  --white: #fdfbfb;
-  --blue: #146BDB;
-  --blue-opac: hsla(214, 83%, 47%, 0.396);
-  --yellow: #FFF4A3;
-  --purple: #8C14DB;
-  --space-1: clamp(1.375rem, 1.2rem + 0.89vw, 2rem);
-  --space-2: clamp(3rem, 1.8rem + 0.89vw, 2.5rem);
-}
-html{
-  padding: 2rem;
-}
-body{
-  background-color: var(--white);
-  font-family: 'Poppins', sans-serif;
-  max-width: 700px;
-  margin: auto;
+  --bg: #fdfbfb;
+  --text: #424242;
+  --muted: #424242;
+  --blue: #0A4A9E;
+  --purple: #6A0FA8;
+  --highlight: #FFF4A3;
+  --highlight-text: #424242;
+  --surface: #ECEAE6;
+  --line: #CFCCC6;
 
+  --font-display: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', Verdana, system-ui, sans-serif;
+
+  --text-base: 1.125rem;   /* 18px — acima do mínimo AAA de 14px */
+  --text-small: 1rem;      /* 16px */
+  --text-label: 0.875rem;  /* 14px — mínimo do perfil Shield */
+  --target: 44px;          /* alvo mínimo do perfil Shield */
+  --radius: 10px;
+  color-scheme: light;
 }
-.main {
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181C;
+    --text: #F2F0EA;
+    --muted: #C2C0BA;
+    --blue: #9EC5FF;
+    --purple: #D4B8F5;
+    --highlight: #FFF4A3;
+    --highlight-text: #16181C;
+    --surface: #2A2D33;
+    --line: #3D4047;
+    color-scheme: dark;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+/* Texto corrido: no máximo 80 caracteres por linha, alinhado à esquerda */
+main {
   display: block;
-  margin-top: 15px;
+  max-width: 80ch;
 }
+
+p,
+li,
+figcaption,
+time {
+  text-align: start;
+}
+
+p {
+  margin: 0 0 2em;  /* espaço após o parágrafo ≥ 2× a fonte */
+}
+
+/* ── Títulos ── */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--text);
+  line-height: 1.3;
+  text-wrap: balance;
+  margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.5rem);
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 2.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.job-title {
+  color: var(--blue);
+}
+
+strong {
+  font-weight: 700;
+}
+
+/* ── Links ── */
+a {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.2em;
+  border-radius: 2px;
+}
+
+a:visited {
+  color: var(--text);
+}
+
+a:hover {
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+  text-decoration-color: currentColor;
+}
+
+/* Foco: anel sólido de 3px afastado do elemento, contraste ≥ 7:1 com o fundo */
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+/* ── Pular para o conteúdo ── */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 1rem;
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: none;
+}
+
+/* ── Menu ── */
 .nav-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
-  flex-direction: row;
-  margin-bottom: 4rem;
-}
-ul{
+  gap: 0.5rem;
   list-style: none;
+  margin: 0 0 3rem;
   padding: 0;
 }
-h1{
-  font-weight: 700;
-  font-size: 2.5rem;
-  line-height: 1.3;
-  color: var(--gray);
-  margin-top: 15px;
-}
-h2{
-  font-weight: 500;
-  font-size: 2rem;
-  line-height: 1.5;
-  color: var(--gray);
-  margin-top: 15px;
-}
-h3{
-  font-weight: 500;
-  font-size: 1.5rem;
-  line-height: 1.5;
-  color: var(--gray);
-  margin-top: 0.1rem;
-  margin-bottom: 0.1rem;
-}
-.job-title{
-  color: var(--blue);
-}
-p, span, figcaption {
-  font-size: 1.125rem;
-  font-weight: 300;
-  line-height: 1.5;
-  color: var(--gray);
-  margin-top: 15px;
-  margin-bottom: 30px;
-}
-a, a:visited {
-  color: var(--gray);
-  display: inline-block;
-  margin-inline-end: 0.5rem;
-  text-decoration-color: var(--blue);
-  text-decoration-thickness: 0.1em;
-  text-underline-offset: 0.15em;
-  font-weight: 500;
-  
-}
-a:focus,a:hover{
-  /* Provide a fallback style for browsers that don't support :focus-visible */
-  outline: none;
-  background-color: var(--yellow);
-}
-   
-.a:focus:not(:focus-visible) {
-  /* Remove the focus indicator on mouse-focus for browsers that do support :focus-visible */
-  background: var(--white);
-}
-   
-a:focus-visible {
- /* Draw a very noticeable focus style for keyboard-focus on browsers that do support:focus-visible */
-  outline: 3px dashed var(--blue);
-  background-color: var(--yellow);
-}
-.space-1{
-  margin-bottom: var(--space-1);
-}
-.space-2{
-  margin-bottom: var(--space-2);
-}
-article{
-  margin-bottom: 3rem;
-}
-article header {
-  margin-block-end: 1em;
-  padding-block: 0.1em;
-  border-bottom: 1px solid var(--gray-opac);
-}
-article header > time {
-  display: block;
-  font-size: 1rem;
-} 
-.teaser-text{
-  margin-bottom: 1rem;
-}
-a#link-externo svg {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 5px;
-  fill: var(--gray);
-}
-a#page {
- color: var(--gray);
- text-decoration: none;
-}
-a[aria-current="page"] {
+
+.nav-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  font-size: var(--text-small);
   text-decoration: none;
-  border-bottom: 3px solid currentColor;
 }
+
+.nav-list a[aria-current="page"] {
+  background-color: var(--surface);
+  box-shadow: inset 0 -3px 0 var(--blue);
+}
+
+.nav-list a[aria-current="page"]:hover {
+  background-color: var(--highlight);
+}
+
+/* ── Avatar ── */
+.avatar {
+  display: block;
+  width: auto;
+  height: 100px;
+}
+
+/* No escuro, o traço cinza da ilustração vira claro para manter o contraste */
+@media (prefers-color-scheme: dark) {
+  .avatar {
+    filter: invert(1);
+  }
+}
+
+/* ── Listas de contato ── */
+.social-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  list-style: none;
+  margin: -1.25rem 0 2em;
+  padding: 0;
+}
+
+.social-list a,
+.inline-target {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+}
+
+/* ── Listas de palestras e artigos ── */
+.teaser-list {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0 0 3rem;
+  padding: 0;
+}
+
+.teaser {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.teaser h2,
+.teaser h3 {
+  text-wrap: wrap;
+  font-size: 1.25rem;
+  margin: 0 0 0.25rem;
+}
+
+.teaser h2 a,
+.teaser h3 a {
+  display: inline-block;
+  min-height: var(--target);
+  padding-block: 0.35rem;
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.teaser time {
+  display: block;
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+.teaser p {
+  margin: 0.5rem 0 0;
+}
+
+.external-icon {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-inline-start: 0.25rem;
+  vertical-align: -0.15em;
+  fill: currentColor;
+}
+
+/* ── Cards de projeto ── */
+.project-list {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-card {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  color: var(--text);
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.project-card:visited {
+  color: var(--text);
+}
+
+.project-card:hover {
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.project-card .project-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0.5rem 0 0;
+}
+
+.project-card:hover .project-title {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.project-card p {
+  margin: 0;
+}
+
+.project-number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-label);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--purple);
+}
+
+.project-card:hover .project-number {
+  color: var(--highlight-text);
+}
+
+/* ── Tags ── */
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+}
+
+.tag {
+  font-size: var(--text-label);
+  font-weight: 700;
+  padding: 0.2em 0.75em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}
+
+/* ── Conteúdo das páginas de projeto ── */
+main figure {
+  margin: 0 0 2rem;
+}
+
+main figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+figcaption {
+  font-size: var(--text-small);
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+main section > ul,
+main .rich-list {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: -1rem 0 2em;
+}
+
+main section > ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Animação que só toca quando a pessoa pede (SC 2.2.2) */
+.media-toggle {
+  margin: 0 0 2rem;
+}
+
+.media-toggle summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--target);
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--blue);
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.2em;
+  border-radius: 2px;
+}
+
+.media-toggle summary:hover {
+  background-color: var(--highlight);
+  color: var(--highlight-text);
+}
+
+.media-toggle figure {
+  margin-top: 1rem;
+}
+
+.notice {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  background-color: var(--surface);
+}
+
+/* ── Rodapé ── */
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+}
+
+.footer p {
+  margin: 0;
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+
+/* ── Utilitários ── */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -141,204 +465,14 @@ a[aria-current="page"] {
   white-space: nowrap;
   border-width: 0;
 }
-.copy{
-  font-size: 1rem;
-}
-  /* ── Accordion component ── */
-  .accordion {
-    margin-top: 1rem;
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
-
-  .accordion-toggle {
-    all: unset;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-family: 'Poppins', sans-serif;
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--blue);
-    text-decoration: underline;
-    text-decoration-color: var(--blue);
-    text-decoration-thickness: 0.1em;
-    text-underline-offset: 0.15em;
-    margin-bottom: 0.5rem;
-  }
-
-  .accordion-toggle:focus-visible {
-    outline: 3px dashed var(--blue);
-    background-color: var(--yellow);
-    border-radius: 2px;
-  }
-
-  .accordion-toggle:hover,
-  .accordion-toggle:focus {
-    background-color: var(--yellow);
-  }
-
-  .accordion-toggle .icon {
-    display: inline-block;
-    transition: transform 0.25s ease;
-    font-style: normal;
-  }
-
-  .accordion-toggle[aria-expanded="true"] .icon {
-    transform: rotate(90deg);
-  }
-
-  .accordion-body {
-    display: none;
-    padding: 1.25rem 0 0.5rem 0;
-    border-top: 1px solid var(--gray-opac);
-    margin-top: 0.5rem;
-  }
-
-  .accordion-body.is-open {
-    display: block;
-    animation: fadeIn 0.2s ease;
-  }
-
-  @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(-4px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  /* ── Section labels inside the accordion ── */
-  .project-section-label {
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--blue);
-    margin-bottom: 0.25rem;
-    margin-top: 1.25rem;
-    display: block;
-  }
-
-  .project-section-label:first-child {
-    margin-top: 0;
-  }
-
-  .accordion-body p {
-    margin-top: 0.25rem;
-    margin-bottom: 0.5rem;
-  }
-
-  /* ── Tag / badge ── */
-  .tag-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: 0.75rem;
-    margin-bottom: 0.5rem;
-    padding: 0;
-    list-style: none;
-  }
-
-  .tag {
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--gray);
-    background-color: var(--gray-opac);
-    border-radius: 100px;
-    padding: 0.2em 0.75em;
-    display: inline-block;
-    margin: 0;
-  }
-
-  /* ── Project number ── */
-  .project-number {
-    font-size: 0.85rem;
-    font-weight: 300;
-    color: var(--blue);
-    display: block;
-    margin-bottom: 0.2rem;
-  }
-/* Link ocupando todo o card */
-.teaser-link {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-}
-
-/* Hover e focus iguais (consistência UX + acessibilidade) */
-.teaser-link:hover,
-.teaser-link:focus-visible {
-  background-color: var(--yellow);
-  outline: none;
-}
-
-/* Aplicar underline só no título */
-.teaser-link:hover h3,
-.teaser-link:focus-visible h3 {
-  text-decoration: underline;
-  text-decoration-color: var(--blue);
-  text-underline-offset: 0.2em;
-}
-
-/* Manter foco acessível forte */
-.teaser-link:focus-visible {
-  outline: 3px dashed var(--blue);
-}
-.teaser-link {
-  display: block;
-  text-decoration: none;
-  color: inherit;
-}
-
-.teaser-link:hover,
-.teaser-link:focus-visible {
-  background-color: var(--yellow);
-}
-.project-list {
-  padding: 0;
-  margin: 0;
-}
-
-.project-list li {
-  list-style: none;
-}
-
-/* Imagem ocupa largura total do card */
-.teaser figure {
-  margin: 0 0 1rem 0;
-}
-
-.teaser img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 4px; /* opcional, mantém minimalismo */
-}
-/* Garante que imagens dentro do conteúdo ocupem toda largura */
-main figure {
-  margin: 0 0 1.5rem 0;
-}
-
-main figure img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-/* Listas dentro do conteúdo (páginas de projeto) */
-main ul {
-  list-style: disc;
-  padding-left: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-/* Espaçamento entre itens */
-main li {
-  margin-bottom: 0.5rem;
-  font-weight: 300;
-}
-.skip-link {
-  position: absolute;
-  top: -40px;
-  left: 0;
-}
-
-.skip-link:focus {
-  top: 0;
 }

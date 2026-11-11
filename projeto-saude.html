@@ -1,85 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-br"><!--<![endif]--><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ana Cuentro — Portfólio</title>
-<meta name="description" content="Portfólio de projetos de design com foco em acessibilidade, inclusão e experiência do usuário.">
-<link rel="stylesheet" href="assets/stylesheet.css">
-<link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
-
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redesign de acessibilidade em aplicativo de saúde pública — Ana Cuentro</title>
+  <meta name="description" content="Portfólio de projetos de design com foco em acessibilidade, inclusão e experiência do usuário.">
+  <link rel="stylesheet" href="/assets/stylesheet.css">
+  <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
 </head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<body>
-  <nav class="nav" aria-label="Menu">
-    <ul role="list" class="nav-list">
-      <li><a href="">Home</a></li>
+  <header>
+    <nav aria-label="Menu principal">
+      <ul class="nav-list">
+      <li><a href="/">Home</a></li>
       <li><a href="/sobre.html">Sobre</a></li>
       <li><a href="/palestras.html">Palestras</a></li>
       <li><a href="/conteudo.html">Conteúdo</a></li>
-      <li><a aria-current="page" href="/portfolio.html">Portfólio</a></li>
-    </ul>
-  </nav>
-  <main>
+      <li><a href="/portfolio.html" aria-current="page">Portfólio</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <img src="/images/spock.png" height="100px" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
+  <main id="conteudo" tabindex="-1">
+    <img class="avatar" src="/images/spock.png" width="100" height="100" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
 
-  <h1>Redesign de acessibilidade em aplicativo de saúde pública</h1>
+    <p class="project-number">Portfólio</p>
+    <h1>Redesign de acessibilidade em aplicativo de saúde pública</h1>
+    <p>Um aplicativo de agendamento do SUS apresentava barreiras críticas que impediam seu uso por pessoas cegas — justamente um público que depende desse serviço.</p>
 
-  <p>
-    Um aplicativo de agendamento do SUS apresentava barreiras críticas que impediam seu uso por pessoas cegas — justamente um público que depende desse serviço.
-  </p>
+    <figure>
+      <img src="/images/projeto-saude-thumb.jpg" alt="Interface do aplicativo de saúde antes e depois das melhorias de acessibilidade">
+      <figcaption>Comparação entre versão original e versão acessível</figcaption>
+    </figure>
 
-  <!-- Thumbnail / capa -->
-  <figure>
-    <img src="/images/projeto-saude-thumb.jpg" alt="Interface do aplicativo de saúde antes e depois das melhorias de acessibilidade">
-    <figcaption>Comparação entre versão original e versão acessível</figcaption>
-  </figure>
+    <section aria-labelledby="objetivo">
+      <h2 id="objetivo">Objetivo</h2>
+      <p>Tornar o fluxo de agendamento utilizável via leitor de tela e teclado, atingindo WCAG 2.1 nível AA.</p>
+    </section>
 
-  <!-- Objetivo -->
-  <section>
-    <h2>Objetivo</h2>
-    <p>
-      Tornar o fluxo de agendamento utilizável via leitor de tela e teclado, atingindo WCAG 2.1 nível AA.
-    </p>
-  </section>
+    <section aria-labelledby="problema">
+      <h2 id="problema">Problema</h2>
+      <p>A interface possuía elementos semânticos incorretos, ausência de rótulos acessíveis e uma ordem de foco inconsistente, tornando a navegação impossível sem visão.</p>
+    </section>
 
-  <!-- Problema -->
-  <section>
-    <h2>Problema</h2>
-    <p>
-      A interface possuía elementos semânticos incorretos, ausência de rótulos acessíveis e uma ordem de foco inconsistente, tornando a navegação impossível sem visão.
-    </p>
-  </section>
+    <section aria-labelledby="processo">
+      <h2 id="processo">Processo</h2>
+      <p>Auditoria com NVDA e axe, seguida de testes com pessoas cegas. As falhas foram documentadas como critérios de aceite acessíveis junto ao time de engenharia.</p>
+    </section>
 
-  <!-- Processo -->
-  <section>
-    <h2>Processo</h2>
-    <p>
-      Auditoria com NVDA e axe, seguida de testes com pessoas cegas. As falhas foram documentadas como critérios de aceite acessíveis junto ao time de engenharia.
-    </p>
-  </section>
+    <section aria-labelledby="solucao">
+      <h2 id="solucao">Solução</h2>
+      <p>Reestruturação semântica, criação de componentes acessíveis e definição de padrões reutilizáveis no design system.</p>
+    </section>
 
-  <!-- Solução -->
-  <section>
-    <h2>Solução</h2>
-    <p>
-      Reestruturação semântica, criação de componentes acessíveis e definição de padrões reutilizáveis no design system.
-    </p>
-  </section>
+    <section aria-labelledby="resultado">
+      <h2 id="resultado">Resultado</h2>
+      <p>Redução de 89% das falhas críticas e autonomia total de usuários cegos no fluxo de agendamento.</p>
+    </section>
 
-  <!-- Resultado -->
-  <section>
-    <h2>Resultado</h2>
-    <p>
-      Redução de 89% das falhas críticas e autonomia total de usuários cegos no fluxo de agendamento.
-    </p>
-  </section>
-
-</main>
+    <p><a class="inline-target" href="/portfolio.html">Voltar para o portfólio</a></p>
+  </main>
 
   <footer class="footer">
-    <a href="/projeto-saude.html">Topo</a>
+    <a href="#topo">Voltar ao topo</a>
+    <p>© 2026 Ana Cuentro</p>
   </footer>
-
-
-</body></html>
+</body>
+</html>
