@@ -1,0 +1,9 @@
+Fontes usadas neste site, hospedadas localmente (subconjunto latino, formato WOFF2).
+Todas são distribuídas sob a SIL Open Font License 1.1: https://openfontlicense.org/open-font-license-official-text/
+
+- Atkinson Hyperlegible — Copyright 2020 Braille Institute of America, Inc.
+  https://fonts.google.com/specimen/Atkinson+Hyperlegible/license
+- Atkinson Hyperlegible Mono — Copyright 2020-2024 The Atkinson Hyperlegible Mono Project Authors
+  https://fonts.google.com/specimen/Atkinson+Hyperlegible+Mono/license
+- Space Grotesk — Copyright 2020 The Space Grotesk Project Authors
+  https://fonts.google.com/specimen/Space+Grotesk/license
