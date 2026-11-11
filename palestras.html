@@ -6,103 +6,122 @@
   <title>Palestras e oficinas — Ana Cuentro</title>
   <link rel="stylesheet" href="/assets/stylesheet.css">
   <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header>
-    <nav aria-label="Menu principal">
-      <ul class="nav-list">
-      <li><a href="/">Home</a></li>
-      <li><a href="/sobre.html">Sobre</a></li>
-      <li><a href="/palestras.html" aria-current="page">Palestras</a></li>
-      <li><a href="/conteudo.html">Conteúdo</a></li>
-      <li><a href="/portfolio.html">Portfólio</a></li>
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html" aria-current="page">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html">Portfólio</a></li>
+        </ul>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <div class="page-head">
+        <p class="kicker">Desde 2019</p>
+        <h1 class="page-title" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Palestras e oficinas</h1>
+        <p class="lead">Conversas sobre acessibilidade, design inclusivo e experiências para pessoas surdas.</p>
+      </div>
+
+      <section class="section" aria-labelledby="titulo-palestras">
+        <h2 id="titulo-palestras">Palestras</h2>
+        <ul class="talks">
+          <li data-spec><span class="spec" aria-hidden="true">link · avisa que abre em nova janela</span>
+            <time datetime="2023-12-02">02 dez 2023</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/live/9Vg4M6ybJbE?si=naJ9PX2A0MKj3zOy&amp;t=5730" target="_blank" rel="noopener noreferrer">Você está especificando seu produto para ser acessível? · Deficiência Tech<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2022-07-30">30 jul 2022</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=nxg4wqUuxe8" target="_blank" rel="noopener noreferrer">Como projetar experiências inclusivas para surdoatletas? · Colabora CESAR<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2022-05-30">30 mai 2022</time>
+            <div class="talk-body">
+              <h3><a href="https://www.instagram.com/p/CdtW1PRLkJR/?img_index=1" target="_blank" rel="noopener noreferrer">Criatividade que não ignora a inclusão, com Isa Meirelles · DEI-22 Diversidade, Equidade e Inclusão na Comunicação, Miami Ad School<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2021-07-01">01 jul 2021</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=K9XYDv3jhY8" target="_blank" rel="noopener noreferrer">UX Design e acessibilidade: por onde começar? · Mentorama<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2020-10-29">29 out 2020</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=GcgqQr4zlhI" target="_blank" rel="noopener noreferrer">UX/UI Acessível · Link Festival<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-11-20">20 nov 2019</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=TebZAnu5K38" target="_blank" rel="noopener noreferrer">Como projetar experiências acessíveis para usuários surdes · UXBB<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-10-30">30 out 2019</time>
+            <div class="talk-body">
+              <h3><a href="https://www.instagram.com/p/B4PkppwHasA/" target="_blank" rel="noopener noreferrer">Os desafios de construir um Design System inclusivo, com Lucas Otsyka (QuintoAndar) · ILA 19 Colômbia<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2019-05-17">17 mai 2019</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=en4orC78E98" target="_blank" rel="noopener noreferrer">Constrangimento positivo: uma reflexão sobre hábitos e acessibilidade · UXConf BR<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="titulo-oficinas">
+        <h2 id="titulo-oficinas">Oficinas</h2>
+        <ul class="talks">
+          <li>
+            <time datetime="2023-12-01">01 dez 2023</time>
+            <div class="talk-body">
+              <h3><a href="https://www.instagram.com/navecoletiva/p/C0UPyl8r-R8/" target="_blank" rel="noopener noreferrer">Como criar experiências acessíveis para todos? · Zona de Propulsão<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2021-04-06">06 abr 2021</time>
+            <div class="talk-body">
+              <h3><a href="https://www.instagram.com/p/CNVfL-In4P0/" target="_blank" rel="noopener noreferrer">Como criar experiências acessíveis para pessoas surdas? · Zona de Propulsão<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
       </ul>
-    </nav>
-  </header>
-
-  <main id="conteudo" tabindex="-1">
-    <img class="avatar" src="/images/spock.png" width="100" height="100" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
-
-    <h1>Palestras e oficinas</h1>
-
-    <section aria-labelledby="titulo-palestras">
-      <h2 id="titulo-palestras">Palestras</h2>
-      <ul class="teaser-list">
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/live/9Vg4M6ybJbE?si=naJ9PX2A0MKj3zOy&amp;t=5730" target="_blank" rel="noopener noreferrer">Você está especificando seu produto para ser acessível? - Deficiência Tech<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2023-12-02">02 de dezembro de 2023</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/watch?v=nxg4wqUuxe8" target="_blank" rel="noopener noreferrer">Como projetar experiências inclusivas para surdoatletas? - Colabora CESAR<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2022-07-30">30 de julho de 2022</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.instagram.com/p/CdtW1PRLkJR/?img_index=1" target="_blank" rel="noopener noreferrer">Criatividade que não ignora a inclusão com Isa Meirelles - DEI-22 Diversidade, Equidade e Inclusão na Comunicação de Miami Ad School<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2022-05-30">30 de maio de 2022</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/watch?v=K9XYDv3jhY8" target="_blank" rel="noopener noreferrer">UX Design e acessibilidade: por onde começar? - Mentorama<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2021-07-01">01 de julho de 2021</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/watch?v=GcgqQr4zlhI" target="_blank" rel="noopener noreferrer">UX/UI Acessível - Link Festival<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2020-10-29">29 de outubro de 2020</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/watch?v=TebZAnu5K38" target="_blank" rel="noopener noreferrer">Como projetar experiências acessíveis para usuários surdes - UXBB<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2019-11-20">20 de novembro de 2019</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.instagram.com/p/B4PkppwHasA/" target="_blank" rel="noopener noreferrer">Os desafios de construir um Design System inclusivo com Lucas Otsyka (QuintoAndar) - ILA 19 Colômbia<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2019-10-30">30 de outubro de 2019</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.youtube.com/watch?v=en4orC78E98" target="_blank" rel="noopener noreferrer">Constrangimento positivo: uma reflexão sobre hábitos e acessibilidade - UXConf BR<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2019-05-17">17 de maio de 2019</time>
-        </article>
-      </li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="titulo-oficinas">
-      <h2 id="titulo-oficinas">Oficinas</h2>
-      <ul class="teaser-list">
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.instagram.com/navecoletiva/p/C0UPyl8r-R8/" target="_blank" rel="noopener noreferrer">Como criar experiências acessíveis para todos? - Zona de Propulsão<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2023-12-01">01 de dezembro de 2023</time>
-        </article>
-      </li>
-      <li>
-        <article class="teaser">
-          <h3><a href="https://www.instagram.com/p/CNVfL-In4P0/" target="_blank" rel="noopener noreferrer">Como criar experiências acessíveis para pessoas surdas? - Zona de Propulsão<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
-          <time datetime="2021-04-06">06 de abril de 2021</time>
-        </article>
-      </li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a href="#topo">Voltar ao topo</a>
-    <p>© 2026 Ana Cuentro</p>
-  </footer>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

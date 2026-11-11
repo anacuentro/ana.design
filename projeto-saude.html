@@ -7,65 +7,85 @@
   <meta name="description" content="Portfólio de projetos de design com foco em acessibilidade, inclusão e experiência do usuário.">
   <link rel="stylesheet" href="/assets/stylesheet.css">
   <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header>
-    <nav aria-label="Menu principal">
-      <ul class="nav-list">
-      <li><a href="/">Home</a></li>
-      <li><a href="/sobre.html">Sobre</a></li>
-      <li><a href="/palestras.html">Palestras</a></li>
-      <li><a href="/conteudo.html">Conteúdo</a></li>
-      <li><a href="/portfolio.html" aria-current="page">Portfólio</a></li>
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html" aria-current="page">Portfólio</a></li>
+        </ul>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <article class="article">
+        <div class="page-head">
+          <p class="kicker">Portfólio</p>
+          <h1 class="page-title" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Redesign de acessibilidade em aplicativo de saúde pública</h1>
+          <p class="lead">Um aplicativo de agendamento do SUS apresentava barreiras críticas que impediam seu uso por pessoas cegas — justamente um público que depende desse serviço.</p>
+        </div>
+
+        <figure data-spec>
+          <span class="spec" aria-hidden="true">img · alt descritivo</span>
+          <img src="/images/projeto-saude-thumb.jpg" alt="Interface do aplicativo de saúde antes e depois das melhorias de acessibilidade">
+          <figcaption>Comparação entre versão original e versão acessível</figcaption>
+        </figure>
+
+        <section aria-labelledby="objetivo">
+          <h2 id="objetivo">Objetivo</h2>
+          <p>Tornar o fluxo de agendamento utilizável via leitor de tela e teclado, atingindo WCAG 2.1 nível AA.</p>
+        </section>
+
+        <section aria-labelledby="problema">
+          <h2 id="problema">Problema</h2>
+          <p>A interface possuía elementos semânticos incorretos, ausência de rótulos acessíveis e uma ordem de foco inconsistente, tornando a navegação impossível sem visão.</p>
+        </section>
+
+        <section aria-labelledby="processo">
+          <h2 id="processo">Processo</h2>
+          <p>Auditoria com NVDA e axe, seguida de testes com pessoas cegas. As falhas foram documentadas como critérios de aceite acessíveis junto ao time de engenharia.</p>
+        </section>
+
+        <section aria-labelledby="solucao">
+          <h2 id="solucao">Solução</h2>
+          <p>Reestruturação semântica, criação de componentes acessíveis e definição de padrões reutilizáveis no design system.</p>
+        </section>
+
+        <section aria-labelledby="resultado">
+          <h2 id="resultado">Resultado</h2>
+          <p>Redução de 89% das falhas críticas e autonomia total de usuários cegos no fluxo de agendamento.</p>
+        </section>
+
+        <p><a class="link44" href="/portfolio.html">Voltar para o portfólio</a></p>
+      </article>
+    </main>
+
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
       </ul>
-    </nav>
-  </header>
-
-  <main id="conteudo" tabindex="-1">
-    <img class="avatar" src="/images/spock.png" width="100" height="100" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
-
-    <p class="project-number">Portfólio</p>
-    <h1>Redesign de acessibilidade em aplicativo de saúde pública</h1>
-    <p>Um aplicativo de agendamento do SUS apresentava barreiras críticas que impediam seu uso por pessoas cegas — justamente um público que depende desse serviço.</p>
-
-    <figure>
-      <img src="/images/projeto-saude-thumb.jpg" alt="Interface do aplicativo de saúde antes e depois das melhorias de acessibilidade">
-      <figcaption>Comparação entre versão original e versão acessível</figcaption>
-    </figure>
-
-    <section aria-labelledby="objetivo">
-      <h2 id="objetivo">Objetivo</h2>
-      <p>Tornar o fluxo de agendamento utilizável via leitor de tela e teclado, atingindo WCAG 2.1 nível AA.</p>
-    </section>
-
-    <section aria-labelledby="problema">
-      <h2 id="problema">Problema</h2>
-      <p>A interface possuía elementos semânticos incorretos, ausência de rótulos acessíveis e uma ordem de foco inconsistente, tornando a navegação impossível sem visão.</p>
-    </section>
-
-    <section aria-labelledby="processo">
-      <h2 id="processo">Processo</h2>
-      <p>Auditoria com NVDA e axe, seguida de testes com pessoas cegas. As falhas foram documentadas como critérios de aceite acessíveis junto ao time de engenharia.</p>
-    </section>
-
-    <section aria-labelledby="solucao">
-      <h2 id="solucao">Solução</h2>
-      <p>Reestruturação semântica, criação de componentes acessíveis e definição de padrões reutilizáveis no design system.</p>
-    </section>
-
-    <section aria-labelledby="resultado">
-      <h2 id="resultado">Resultado</h2>
-      <p>Redução de 89% das falhas críticas e autonomia total de usuários cegos no fluxo de agendamento.</p>
-    </section>
-
-    <p><a class="inline-target" href="/portfolio.html">Voltar para o portfólio</a></p>
-  </main>
-
-  <footer class="footer">
-    <a href="#topo">Voltar ao topo</a>
-    <p>© 2026 Ana Cuentro</p>
-  </footer>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

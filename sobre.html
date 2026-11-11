@@ -6,36 +6,64 @@
   <title>Sobre — Ana Cuentro</title>
   <link rel="stylesheet" href="/assets/stylesheet.css">
   <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
 <body id="topo">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header>
-    <nav aria-label="Menu principal">
-      <ul class="nav-list">
-      <li><a href="/">Home</a></li>
-      <li><a href="/sobre.html" aria-current="page">Sobre</a></li>
-      <li><a href="/palestras.html">Palestras</a></li>
-      <li><a href="/conteudo.html">Conteúdo</a></li>
-      <li><a href="/portfolio.html">Portfólio</a></li>
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html" aria-current="page">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html">Portfólio</a></li>
+        </ul>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-text">
+          <p class="kicker">Minha história</p>
+          <h1 class="page-title" id="titulo" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Sobre</h1>
+          <p class="lead">Eu nasci e cresci em Recife/PE e há 4 anos estou morando em São Paulo.</p>
+        </div>
+        <div class="sign" data-spec>
+          <span class="spec" aria-hidden="true">img · alt descritivo</span>
+          <img src="/images/spock.png" width="120" height="120" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
+          <p>Meu nome (sinal) na comunidade surda.</p>
+        </div>
+      </section>
+
+      <div class="prose">
+        <p>Meu background é Design Gráfico, o meu sonho era ser designer de créditos iniciais e finais dos filmes. Como meu pai é jornalista e crítico de cinema, eu assistia muitos filmes, principalmente os clássicos. Os trabalhos do title designer Saul Bass que despertou esse interesse, mas com o tempo fui achando outros caminhos e minha paixão é Acessibilidade. <span role="img" aria-label="coração azul">💙</span></p>
+        <p>Eu sou poliglota! Eu amo estudar línguas. Sei falar Libras, inglês, espanhol (super enferrujada), um pouco de ASL e Sinais Internacionais que aprendi para conversar com surdoatletas do mundo inteiro na Deaflympics.</p>
+        <p>Eu sou surdoatleta de handebol da seleção paulista e seleção brasileira desde ano passado. Eu sempre fui goleira desde criança e está no sangue (meu pai e meu tio foram goleiros de handebol). Em 2022, ganhamos o Bronze no Deaflympics. Sim, eu sou medalhista olímpica.</p>
+        <p>Eu sou surda oralizada e falo Libras também, mas só comecei a aprender em 2011. Meu nome (sinal) na comunidade surda é esse: <span role="img" aria-label="saudação vulcana">🖖</span>. Porque eu gosto muito de Star Trek e tenho uma tatuagem da saudação vulcana.</p>
+      </div>
+    </main>
+
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
       </ul>
-    </nav>
-  </header>
-
-  <main id="conteudo" tabindex="-1">
-    <img class="avatar" src="/images/spock.png" width="100" height="100" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
-
-    <h1>Sobre</h1>
-    <p>Eu nasci e cresci em Recife/PE e há 4 anos estou morando em São Paulo.</p>
-    <p>Meu background é Design Gráfico, o meu sonho era ser designer de créditos iniciais e finais dos filmes. Como meu pai é jornalista e crítico de cinema, eu assistia muitos filmes, principalmente os clássicos. Os trabalhos do title designer Saul Bass que despertou esse interesse, mas com o tempo fui achando outros caminhos e minha paixão é Acessibilidade. <span role="img" aria-label="coração azul">💙</span></p>
-    <p>Eu sou poliglota! Eu amo estudar línguas. Sei falar Libras, inglês, espanhol (super enferrujada), um pouco de ASL e Sinais Internacionais que aprendi para conversar com surdoatletas do mundo inteiro na Deaflympics.</p>
-    <p>Eu sou surdoatleta de handebol da seleção paulista e seleção brasileira desde ano passado. Eu sempre fui goleira desde criança e está no sangue (meu pai e meu tio foram goleiros de handebol). Em 2022, ganhamos o Bronze no Deaflympics. Sim, eu sou medalhista olímpica.</p>
-    <p>Eu sou surda oralizada e falo Libras também, mas só comecei a aprender em 2011. Meu nome (sinal) na comunidade surda é esse: <span role="img" aria-label="saudação vulcana">🖖</span>. Porque eu gosto muito de Star Trek e tenho uma tatuagem da saudação vulcana.</p>
-  </main>
-
-  <footer class="footer">
-    <a href="#topo">Voltar ao topo</a>
-    <p>© 2026 Ana Cuentro</p>
-  </footer>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
