@@ -1,55 +1,138 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Cuentro</title>
-    <meta name="description" content="Designer de Produtos com foco em Acessibilidade digital">
-    <meta name="keywords" content="workshop de acessibilidade, acessibilidade, acessibilidade digital, capacitação em acessibilidade, treinamento de acessibilidade, a11y">
-    <meta property="og:url" content="https://anacuentro.com.br">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt-br">
-    <meta property="og:title" content="Ana Cuentro | Designer de Produtos com foco em Acessibilidade digital">
-    <link rel="stylesheet" href="assets/stylesheet.css">
-    <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RTLDS85WC3"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-RTLDS85WC3');
-    </script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Cuentro — Designer de Produtos com foco em Acessibilidade</title>
+  <meta name="description" content="Designer de Produtos com foco em Acessibilidade digital">
+  <meta name="keywords" content="workshop de acessibilidade, acessibilidade, acessibilidade digital, capacitação em acessibilidade, treinamento de acessibilidade, a11y">
+  <meta property="og:url" content="https://anacuentro.com.br">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ana Cuentro | Designer de Produtos com foco em Acessibilidade digital">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RTLDS85WC3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-RTLDS85WC3');
+  </script>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/stylesheet.css">
+  <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
-<body>
-    <nav class="nav" aria-label="Menu">
-        <ul role="list" class="nav-list">
-           <li> <a aria-current="page" href="/">Home</a> </li>
-            <li><a href="/sobre.html">Sobre</a></li>
-            <li><a href="/palestras.html">Palestras</a></li>
-            <li><a href="/conteudo.html">Conteúdo</a></li>
-            <li><a href="/portfolio.html">Portfólio</a></li>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/" aria-current="page">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html">Portfólio</a></li>
         </ul>
-    </nav>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
 
-    <main>
-        <img src="/images/spock.png"  height="100px" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
-        <h1 class="job-title">Interfaces, Design Systems e Acessibilidade</h1>
-        <p>Oi! Meu nome é Ana Cuentro! Eu sou Designer de Produtos com foco em Acessibilidade digital.</p> 
-          
-        <p>Acredito que Acessibilidade é sobre pessoas, que possuem características, vivências e necessidades diferentes.</p>
+    <main id="conteudo" tabindex="-1">
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-text">
+          <p class="hello">Oi, eu sou a Ana <span role="img" aria-label="saudação vulcana">🖖</span></p>
+          <h1 id="titulo" data-spec><span class="spec" aria-hidden="true">h1 · contraste AAA</span>Desenho produtos digitais que funcionam para <mark>todo mundo</mark>.</h1>
+          <p class="lead">Sou designer de produtos com foco em acessibilidade, interfaces e design systems. Para mim, acessibilidade não é checklist: é sobre pessoas, cada uma com seu jeito de ver, ouvir, tocar e entender o mundo.</p>
+          <div class="actions">
+            <a class="btn" href="/portfolio.html" data-spec><span class="spec" aria-hidden="true">link · alvo de 48px</span>Ver meu portfólio</a>
+            <a class="link44" href="mailto:oi@anacuentro.com.br">Falar comigo por e-mail</a>
+          </div>
+        </div>
+        <div class="sign" data-spec>
+          <span class="spec" aria-hidden="true">img · alt descritivo</span>
+          <img src="/images/spock.png" width="106" height="120" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
+          <p>Este é o meu sinal na comunidade surda. Sim, por causa de Star Trek.</p>
+        </div>
+      </section>
 
-        <p> Estou em:
-        <a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only">(abre em uma nova janela)</span></a>| <a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(abre em uma nova janela)</span></a></p>
-        <p>E você pode me mandar um <a href="mailto:oi@anacuentro.com.br">e-mail</a>.</p>
+      <section class="section" aria-labelledby="t-proj">
+        <div class="section-head">
+          <h2 id="t-proj">Projeto em destaque</h2>
+          <a class="link44" href="/portfolio.html">Ver todos os projetos</a>
+        </div>
+        <a class="project" href="/projeto-especificacao.html" data-spec>
+            <span class="spec" aria-hidden="true">link · nome acessível: título do projeto</span>
+            <img src="/images/projeto-especificacao-thumb.jpg" width="1840" height="882" alt="">
+            <span class="project-body">
+              <span class="kicker">Banco Carrefour</span>
+              <strong class="project-title">Evolução da especificação de acessibilidade</strong>
+              <span>Como um documento longo e difícil de usar virou um sistema prático, dentro do Figma e do design system.</span>
+            </span>
+          </a>
+      </section>
 
+      <section class="section" aria-labelledby="t-pal">
+        <div class="section-head">
+          <h2 id="t-pal">Palestras recentes</h2>
+          <a class="link44" href="/palestras.html">Ver todas as palestras</a>
+        </div>
+        <ul class="talks">
+          <li data-spec><span class="spec" aria-hidden="true">link · avisa que abre em nova janela</span>
+            <time datetime="2023-12-02">02 dez 2023</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/live/9Vg4M6ybJbE?si=naJ9PX2A0MKj3zOy&amp;t=5730" target="_blank" rel="noopener noreferrer">Você está especificando seu produto para ser acessível? · Deficiência Tech<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2022-07-30">30 jul 2022</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=nxg4wqUuxe8" target="_blank" rel="noopener noreferrer">Como projetar experiências inclusivas para surdoatletas? · Colabora CESAR<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+          <li>
+            <time datetime="2021-07-01">01 jul 2021</time>
+            <div class="talk-body">
+              <h3><a href="https://www.youtube.com/watch?v=K9XYDv3jhY8" target="_blank" rel="noopener noreferrer">UX Design e acessibilidade: por onde começar? · Mentorama<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></h3>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="t-fatos">
+        <div class="section-head">
+          <h2 id="t-fatos">Um pouco sobre mim</h2>
+          <a class="link44" href="/sobre.html">Ler minha história</a>
+        </div>
+        <dl class="sheet">
+          <div><dt>Identidade</dt><dd><strong>Surda oralizada</strong><span>Falo Libras, inglês, espanhol, um pouco de ASL e Sinais Internacionais.</span></dd></div>
+          <div><dt>Esporte</dt><dd><strong>Medalhista olímpica</strong><span>Goleira da seleção brasileira de handebol de surdos. Bronze na Deaflympics 2022.</span></dd></div>
+          <div><dt>Palco</dt><dd><strong>10 palestras e oficinas</strong><span>Desde 2019, falando de acessibilidade em eventos como UXConf BR e Link Festival.</span></dd></div>
+          <div><dt>Origem</dt><dd><strong>Recife → São Paulo</strong><span>Comecei no design gráfico sonhando em criar créditos de filmes.</span></dd></div>
+        </dl>
+      </section>
     </main>
 
-    <footer class="footer" >
-      <p class="copy">Copyright 2024 — Ana Cuentro</p>
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+      </ul>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
     </footer>
+  </div>
 </body>
-                                   
+</html>

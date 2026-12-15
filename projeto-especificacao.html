@@ -1,122 +1,135 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ana Cuentro — Especificação de Acessibilidade</title>
-  <link rel="stylesheet" href="assets/stylesheet.css">
+  <title>Evolução da especificação de acessibilidade — Ana Cuentro</title>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/stylesheet.css">
   <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<body>
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html" aria-current="page">Portfólio</a></li>
+        </ul>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
 
-  <nav class="nav" aria-label="Menu">
-    <ul role="list" class="nav-list">
-      <li><a href="/">Home</a></li>
-      <li><a href="/sobre.html">Sobre</a></li>
-      <li><a href="/palestras.html">Palestras</a></li>
-      <li><a href="/conteudo.html">Conteúdo</a></li>
-      <li><a aria-current="page" href="/portfolio.html">Portfólio</a></li>
-    </ul>
-  </nav>
+    <main id="conteudo" tabindex="-1">
+      <article class="article">
+        <div class="page-head">
+          <p class="kicker">Portfólio · Banco Carrefour</p>
+          <h1 class="page-title" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Evolução da especificação de acessibilidade</h1>
+          <p class="lead">A especificação de acessibilidade do Banco Carrefour evoluiu de um documento extenso e pouco operacional para um sistema prático, reutilizável e integrado ao fluxo de design. Permitindo que acessibilidade deixasse de ser etapa final e passasse a fazer parte da construção do produto desde o início.</p>
+          <ul class="tags"><li>Design System</li><li>Figma</li><li>Especificação</li></ul>
+        </div>
 
-  <main>
+        <figure data-spec>
+          <span class="spec" aria-hidden="true">img · alt descritivo</span>
+          <img src="/images/projeto-especificacao-thumb.jpg" width="1840" height="882" alt="Exemplo de especificação de acessibilidade estruturada por componentes no Figma">
+        </figure>
 
-    <img src="/images/spock.png" height="100px" alt="Ilustração da saudação vulcana de Spock, símbolo de Star Trek">
+        <section aria-labelledby="objetivo">
+          <h2 id="objetivo">Objetivo</h2>
+          <p>Evoluir a especificação de acessibilidade para um modelo mais simples e aplicável no dia a dia. A proposta era reduzir complexidade e tornar o uso mais consistente entre diferentes times.</p>
+          <ul>
+            <li>Tornar a especificação mais prática</li>
+            <li>Facilitar o uso por design, dev e QA</li>
+            <li>Integrar ao fluxo e ao design system</li>
+          </ul>
+        </section>
 
-    <h1>Evolução da especificação de acessibilidade</h1>
+        <section aria-labelledby="problema">
+          <h2 id="problema">Problema</h2>
+          <p>A versão anterior era extensa e pouco operacional, o que gerava dúvidas, retrabalho e inconsistências. Muitos problemas de acessibilidade já surgiam no design, mas não eram bem especificados.</p>
+          <ul>
+            <li>Leitura difícil e excesso de texto</li>
+            <li>Processo manual e repetitivo</li>
+            <li>Baixo alinhamento entre times</li>
+            <li>Diferenças entre Android e iOS não consideradas</li>
+          </ul>
+          <figure>
+            <img src="/images/antiga-spec.jpg" width="2000" height="1170" alt="Exemplo de especificação de acessibilidade antiga no Figma">
+          </figure>
+        </section>
 
-    <p>
-      A especificação de acessibilidade do Banco Carrefour evoluiu de um documento extenso e pouco operacional para um sistema prático, reutilizável e integrado ao fluxo de design. Permitindo que acessibilidade deixasse de ser etapa final e passasse a fazer parte da construção do produto desde o início.
-    </p>
+        <section aria-labelledby="processo">
+          <h2 id="processo">Processo</h2>
+          <p>Conduzi um diagnóstico com especialistas e times, analisando o fluxo completo e identificando gargalos. A partir disso, explorei formas de simplificar, padronizar e automatizar a especificação.</p>
+          <ul>
+            <li>Mapeamento de dores reais</li>
+            <li>Análise do fluxo design → dev → QA</li>
+            <li>Identificação de redundâncias</li>
+            <li>Testes com biblioteca e automações no Figma</li>
+          </ul>
+        </section>
 
-    <!-- Thumbnail -->
-    <figure>
-      <img src="/images/projeto-especificacao-thumb.jpg" alt="Exemplo de especificação de acessibilidade estruturada por componentes no Figma">
-    </figure>
+        <section aria-labelledby="solucao">
+          <h2 id="solucao">Solução</h2>
+          <p>Reestruturei a especificação como um sistema mais escalável, integrado ao design system e com foco em reutilização.</p>
+          <ul>
+            <li>Componentização da acessibilidade</li>
+            <li>Biblioteca no Figma com padrões</li>
+            <li>Checklist objetivo para designers</li>
+            <li>Automação da ordem de navegação</li>
+            <li>Documentação complementar e suporte</li>
+          </ul>
+          <figure>
+            <img src="/images/nova-spec.jpg" width="1600" height="709" alt="Exemplo de especificação de acessibilidade nova estruturada por componentes no Figma">
+          </figure>
+          <details class="media-toggle">
+            <summary>Ver animação: como usar a especificação no Figma</summary>
+            <figure>
+              <img src="/images/pratica-spec.gif" width="1876" height="982" loading="lazy" alt="Animação mostrando na prática como usar a especificação no Figma">
+              <figcaption>A animação só aparece quando você abre esta seção. Para parar, feche a seção.</figcaption>
+            </figure>
+          </details>
+        </section>
 
-    <section>
-  <h2>Objetivo</h2>
-  <p>
-    Evoluir a especificação de acessibilidade para um modelo mais simples e aplicável no dia a dia. A proposta era reduzir complexidade e tornar o uso mais consistente entre diferentes times.
-  </p>
-  <ul>
-    <li>Tornar a especificação mais prática</li>
-    <li>Facilitar o uso por design, dev e QA</li>
-    <li>Integrar ao fluxo e ao design system</li>
-  </ul>
-</section>
+        <section aria-labelledby="resultado">
+          <h2 id="resultado">Resultado</h2>
+          <p>A nova abordagem trouxe mais clareza, eficiência e consistência, além de fortalecer a cultura de acessibilidade no time.</p>
+          <ul>
+            <li>Redução de retrabalho</li>
+            <li>Melhor alinhamento entre áreas</li>
+            <li>Especificação mais rápida de aplicar</li>
+            <li>Acessibilidade considerada desde o início</li>
+          </ul>
+        </section>
 
-<section>
-  <h2>Problema</h2>
-  <p>
-    A versão anterior era extensa e pouco operacional, o que gerava dúvidas, retrabalho e inconsistências. Muitos problemas de acessibilidade já surgiam no design, mas não eram bem especificados.
-  </p>
-  <ul>
-    <li>Leitura difícil e excesso de texto</li>
-    <li>Processo manual e repetitivo</li>
-    <li>Baixo alinhamento entre times</li>
-    <li>Diferenças entre Android e iOS não consideradas</li>
-  </ul>
+        <p><a class="link44" href="/portfolio.html">Voltar para o portfólio</a></p>
+      </article>
+    </main>
 
-      <figure>
-      <img src="/images/antiga-spec.jpg" alt="Exemplo de especificação de acessibilidade antiga no Figma">
-    </figure>
-</section>
-
-<section>
-  <h2>Processo</h2>
-  <p>
-    Conduzi um diagnóstico com especialistas e times, analisando o fluxo completo e identificando gargalos. A partir disso, explorei formas de simplificar, padronizar e automatizar a especificação.
-  </p>
-  <ul>
-    <li>Mapeamento de dores reais</li>
-    <li>Análise do fluxo design → dev → QA</li>
-    <li>Identificação de redundâncias</li>
-    <li>Testes com biblioteca e automações no Figma</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Solução</h2>
-  <p>
-    Reestruturei a especificação como um sistema mais escalável, integrado ao design system e com foco em reutilização.
-  </p>
-  <ul>
-    <li>Componentização da acessibilidade</li>
-    <li>Biblioteca no Figma com padrões</li>
-    <li>Checklist objetivo para designers</li>
-    <li>Automação da ordem de navegação</li>
-    <li>Documentação complementar e suporte</li>
-  </ul>
-
-    <figure>
-      <img src="/images/nova-spec.jpg" alt="Exemplo de especificação de acessibilidade nova estruturada por componentes no Figma">
-    </figure>
-    <figure>
-      <img src="/images/pratica-spec.gif" alt="Video com prática de como usar a especificaçãono Figma">
-    </figure>
-
-</section>
-
-<section>
-  <h2>Resultado</h2>
-  <p>
-    A nova abordagem trouxe mais clareza, eficiência e consistência, além de fortalecer a cultura de acessibilidade no time.
-  </p>
-  <ul>
-    <li>Redução de retrabalho</li>
-    <li>Melhor alinhamento entre áreas</li>
-    <li>Especificação mais rápida de aplicar</li>
-    <li>Acessibilidade considerada desde o início</li>
-  </ul>
-</section>
-
-  </main>
-
-  <footer class="footer">
-    <a href="#top">Topo</a>
-  </footer>
-
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+      </ul>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

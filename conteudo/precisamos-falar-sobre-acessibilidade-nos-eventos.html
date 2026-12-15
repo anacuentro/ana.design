@@ -1,46 +1,64 @@
 <!DOCTYPE html>
-<!--[if lte IE 9]>
-<html class="ie" lang="en">
-<![endif]-->
-<!--[if gt IE 9]><!-->
-<html lang="pt-br">
-<!--<![endif]-->
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Cuentro</title>
-    <link rel="stylesheet" href="../assets/stylesheet.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Precisamos falar sobre acessibilidade nos eventos — Ana Cuentro</title>
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/stylesheet.css">
+  <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
 </head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<body>
-    <nav class="nav" aria-label="Menu">
-        <ul role="list" class="nav-list">
-           <li> <a href="/">Home</a> </li>
-            <li><a href="/sobre.html">Sobre</a></li>
-            <li><a href="/conteudo.html">Conteúdo</a></li>
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html" aria-current="page">Conteúdo</a></li>
+          <li><a href="/portfolio.html">Portfólio</a></li>
         </ul>
-    </nav>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
 
-    <section>
-        <img src="/images/spock.png"  height="100px" alt="Desenho da saudação vulcânica de Spock">        
+    <main id="conteudo" tabindex="-1">
+      <article class="article">
+        <div class="page-head">
+          <p class="kicker">Conteúdo · <time datetime="2018-09-25">25 de setembro de 2018</time></p>
+          <h1 class="page-title" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Precisamos falar sobre acessibilidade nos eventos</h1>
+        </div>
 
-        <h1>Precisamos falar sobre acessibilidade nos eventos</h1>
-        <span>25 de setembro de 2018</span>
+        <p class="notice"><span><strong>Atenção!</strong> Aqui é um estudo da estrutura de um artigo. Se tiver interesse em ler, pode ler no <a href="https://medium.com/cesar-update/precisamos-falar-sobre-acessibilidade-nos-eventos-3a625291484e" target="_blank" rel="noopener noreferrer">post original<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a>.</span></p>
 
-        <p class="space-2">⚠️ <strong>Atenção!</strong> Aqui é um estudo da estrutura de um artigo. Se tiver interesse em ler, pode ler no <a href="https://medium.com/cesar-update/precisamos-falar-sobre-acessibilidade-nos-eventos-3a625291484e">post original</a>.</p>
+        <p>Gosto muito participar de palestras e workshops, mas tem um probleminha que quase sempre enfrento: nem sempre são acessíveis, especificamente para mim, em Libras. Tenho deficiência auditiva e, nos eventos, dependo da Língua Brasileira de Sinais — Libras (é língua e não linguagem, tá bom?). E sim, nós temos uma <a href="http://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm" target="_blank" rel="noopener noreferrer">segunda língua oficial<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a> no Brasil e é <strong>Libras</strong>. Ela só foi reconhecida em 2002 pela lei federal 10.436/02 (e regulamentada pelo Decreto Federal 5.626/05).</p>
 
+        <p><a class="link44" href="/conteudo.html">Voltar para o conteúdo</a></p>
+      </article>
+    </main>
 
-        <p>Gosto muito participar de palestras e workshops, mas tem um probleminha que quase sempre enfrento: nem sempre
-            são acessíveis, especificamente para mim, em Libras. Tenho deficiência auditiva e, nos eventos, dependo da
-            Língua Brasileira de Sinais — Libras (é língua e não linguagem, tá bom?). E sim, nós temos uma <a
-            href="http://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm">segunda
-            língua oficial</a> no Brasil e é <strong>Libras</strong> Ela só foi reconhecida em 2002 pela lei federal 10.436/02 (e
-            regulamentada pelo Decreto Federal 5.626/05).</p>
-
-    </section>
-
-    <footer class="footer">
-        <a href="#top"> Topo</a>
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+      </ul>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
     </footer>
+  </div>
 </body>
+</html>

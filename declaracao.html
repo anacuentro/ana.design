@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Declaração de acessibilidade — Ana Cuentro</title>
+  <meta name="description" content="Declaração de acessibilidade do site de Ana Cuentro: meta, situação atual, limitações conhecidas e como avisar sobre uma barreira.">
+  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/space-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/stylesheet.css">
+  <link rel="icon" type="image/x-icon" href="/images/spockIcon.ico">
+  <script src="/assets/site.js" defer></script>
+  <script src="/ferramentas/js/preferencias.js" defer></script>
+</head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="page">
+    <header class="top" data-spec>
+      <span class="spec" aria-hidden="true">header · menu principal</span>
+      <a class="brand" href="/">Ana Cuentro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/sobre.html">Sobre</a></li>
+          <li><a href="/palestras.html">Palestras</a></li>
+          <li><a href="/conteudo.html">Conteúdo</a></li>
+          <li><a href="/portfolio.html">Portfólio</a></li>
+        </ul>
+      </nav>
+      <button class="spec-toggle" id="spec-toggle" type="button" aria-pressed="false" hidden><span class="dot" aria-hidden="true"></span>Especificação de acessibilidade</button>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <article class="article">
+        <div class="page-head">
+          <p class="kicker">Compromisso</p>
+          <h1 class="page-title" data-spec><span class="spec" aria-hidden="true">h1 · título da página</span>Declaração de acessibilidade</h1>
+          <p class="lead">Eu trabalho com acessibilidade e sou uma pessoa surda. Este site precisa funcionar para todo mundo, e esta página conta com sinceridade onde ele está hoje.</p>
+        </div>
+
+        <div class="status">
+          <strong>Meta: WCAG 2.2, nível AAA</strong>
+          <p>Situação atual: em avaliação. Os testes automáticos passam em todas as páginas. Os testes manuais com tecnologia assistiva ainda estão em andamento, então não declaro conformidade total por enquanto.</p>
+        </div>
+
+        <section aria-labelledby="ja-faz">
+          <h2 id="ja-faz">O que este site já faz</h2>
+          <ul>
+            <li>Texto com contraste de pelo menos 7:1, nos temas claro e escuro.</li>
+            <li>Tudo funciona pelo teclado, com foco sempre visível e um link para pular o menu.</li>
+            <li>Links e botões com área de toque de pelo menos 44 por 44 pixels.</li>
+            <li>Páginas que se ajustam a telas de 320 pixels sem rolagem para os lados.</li>
+            <li>Imagens com texto alternativo e títulos em ordem lógica.</li>
+            <li>As animações são curtas e discretas. Elas desligam quando o seu sistema pede menos movimento ou quando você marca "Pausar animações" no painel de preferências.</li>
+            <li>Links que abrem em nova janela avisam antes.</li>
+            <li>Um painel de preferências para ajustar zoom, contraste, fonte e espaçamento do texto.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="limitacoes">
+          <h2 id="limitacoes">Limitações conhecidas</h2>
+          <ul>
+            <li><strong>Conteúdo em outros sites.</strong> Palestras e artigos ficam no YouTube, Instagram e Medium. Não controlo a acessibilidade dessas plataformas, e pode haver vídeos sem legendas revisadas ou sem janela de Libras.</li>
+            <li><strong>Testes manuais em andamento.</strong> A navegação com leitores de tela (NVDA e VoiceOver) e com controle por voz ainda não foi concluída.</li>
+            <li><strong>Painel de preferências.</strong> É uma ferramenta de código aberto feita por outras pessoas. Ela ajuda a personalizar a leitura, mas não substitui as configurações do seu navegador ou sistema.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="avaliacao">
+          <h2 id="avaliacao">Como este site foi avaliado</h2>
+          <ul>
+            <li>Avaliação automática com axe-core em todas as páginas, com as regras de nível A, AA e AAA.</li>
+            <li>Medição de contraste, tamanho de fonte, área de toque e ordem de navegação pelo teclado.</li>
+            <li>O relatório completo está no <a href="https://github.com/anacuentro/ana.design/blob/main/REPORT.md" target="_blank" rel="noopener noreferrer">arquivo REPORT.md do repositório do site<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a>.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="barreira">
+          <h2 id="barreira">Encontrou uma barreira?</h2>
+          <p>Me conta. Escreva para <a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a> dizendo em qual página foi, o que você tentou fazer e qual tecnologia assistiva estava usando, se for o caso. Eu leio todas as mensagens e respondo assim que possível.</p>
+        </section>
+
+        <p class="mono">Última atualização: 10 de novembro de 2026.</p>
+      </article>
+    </main>
+
+    <footer class="foot" data-spec>
+      <span class="spec" aria-hidden="true">footer · contato</span>
+      <p class="foot-big">Vamos conversar? Vida longa e próspera <span role="img" aria-label="saudação vulcana">🖖</span></p>
+      <ul class="contact">
+        <li><a href="mailto:oi@anacuentro.com.br">oi@anacuentro.com.br</a></li>
+        <li><a href="https://www.linkedin.com/in/anacuentro/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+        <li><a href="https://instagram.com/anacuentro" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre em uma nova janela)</span><svg class="external-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path></svg></a></li>
+      </ul>
+      <div class="foot-meta">
+        <p>© 2026 Ana Cuentro</p>
+        <a class="link44" href="/declaracao.html" aria-current="page">Declaração de acessibilidade</a>
+        <a class="link44" href="#topo">Voltar ao topo</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
