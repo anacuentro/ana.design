@@ -35,9 +35,9 @@ button,a{font:inherit}
 <canvas id="cv" aria-hidden="true"></canvas>
 
 <style>
-main{position:relative;z-index:1;max-width:480px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;
- padding:max(50px,calc(env(safe-area-inset-top) + 44px)) 16px max(28px,calc(env(safe-area-inset-bottom) + 20px))}
-h1{margin:0;font-weight:400;font-size:clamp(38px,11vw,52px);line-height:1.05;text-shadow:3px 3px 0 var(--pink),6px 6px 0 var(--line);text-wrap:balance}
+main{position:relative;z-index:1;max-width:480px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;
+ padding:max(44px,calc(env(safe-area-inset-top) + 40px)) 16px max(28px,calc(env(safe-area-inset-bottom) + 20px))}
+h1{margin:0;font-weight:400;font-size:clamp(34px,10vw,48px);line-height:1.05;text-shadow:3px 3px 0 var(--pink),6px 6px 0 var(--line);text-wrap:balance}
 h1:focus{outline:none}
 .in{animation:pop .5s steps(5) both}
 @keyframes pop{from{transform:translateY(16px) scale(.8);opacity:0}to{transform:none;opacity:1}}
@@ -72,21 +72,26 @@ h1:focus{outline:none}
 <style>
 #s2{width:100%;display:flex;flex-direction:column;align-items:center;gap:8px}
 #s2[hidden]{display:none}
-.box{width:100%;background:#0e0b22;padding:8px 12px;box-shadow:0 0 0 4px #4a3f8f,6px 6px 0 4px rgba(0,0,0,.35);margin-bottom:10px}
+.box{width:100%;background:#0e0b22;padding:6px 12px;box-shadow:0 0 0 4px #4a3f8f,6px 6px 0 4px rgba(0,0,0,.35);margin-bottom:10px}
 .hint{margin:0;font-weight:400;font-size:23px;line-height:1.1;color:var(--yel)}
 .hint small{display:block;font-weight:400;font-size:20px;color:var(--ink);margin-top:2px}
-#hud{margin:6px 0 0;padding-top:4px;border-top:2px dashed #4a3f8f;font-size:20px;color:#8fe3da;min-height:1.4em}
-.card{width:100%;margin-top:4px;background:var(--ink);color:var(--line);padding:12px 16px 20px;text-align:left;
+#hud{margin:2px 0 0;font-size:20px;color:#8fe3da;min-height:1.4em}
+.card{width:100%;margin-top:4px;background:var(--ink);color:var(--line);padding:12px 16px 16px;text-align:left;
  box-shadow:0 0 0 4px var(--line),8px 8px 0 4px rgba(0,0,0,.35)}
-.tag{display:inline-block;margin:0 0 8px;padding:2px 10px;font-weight:400;font-size:28px;background:var(--pink);color:#fff;box-shadow:0 0 0 3px var(--line)}
-.card ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:4px}
+.tag{display:inline-block;margin:0 0 6px;padding:0 8px;font-weight:400;font-size:24px;background:var(--pink);color:#fff;box-shadow:0 0 0 3px var(--line)}
+.card ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .card li{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1.1}
 .card svg{flex:none;width:24px;height:24px;fill:currentColor;shape-rendering:crispEdges;color:#6b3fd1}
-.card .btn{width:100%;font-size:26px;background:var(--teal);box-shadow:inset -4px -4px 0 #1e8c82,inset 4px 4px 0 #9ff0e8,0 0 0 4px var(--line),0 8px 0 4px #0b0920}
+.card .addr{display:flex;align-items:center;gap:12px;margin:4px 0 0;padding:8px 12px 10px;color:var(--line);text-decoration:none;background:#c9f2ec;
+ box-shadow:inset -4px -4px 0 #7fd8cc,inset 4px 4px 0 #effcfa,0 0 0 3px var(--line);touch-action:manipulation}
+.card .addr:active{transform:translateY(3px)}
+.addr span{flex:1}
+.addr small{display:block;margin-top:2px;font-size:22px;color:#1e6b63;text-decoration:underline;text-underline-offset:3px}
+.addr .arrow{font-size:32px;line-height:1}
 </style>
   <div id="s2" hidden>
     <div class="box">
-      <p class="hint">Faça cócegas neles: toque nos rostos!<small>Estoure os balões. E psiu: tem um combo secreto.</small></p>
+      <p class="hint">Faça cócegas: toque nos rostos!<small>Estoure os balões. Psiu: tem um combo secreto.</small></p>
       <p id="hud">&nbsp;</p>
     </div>
     <div class="card">
@@ -94,9 +99,8 @@ h1:focus{outline:none}
       <ul>
         <li><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 0h1v2H2zM5 0h1v2H5zM1 1h6v2H1zM1 3h1v4H1zM6 3h1v4H6zM2 6h4v1H2zM3 4h1v1H3zM5 4h1v1H5z"/></svg><span>Quarta-feira, 30 de dezembro</span></li>
         <li><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 0h4v1H2zM1 1h1v1H1zM6 1h1v1H6zM0 2h1v4H0zM7 2h1v4H7zM1 6h1v1H1zM6 6h1v1H6zM2 7h4v1H2zM3 2h1v2H3zM4 3h2v1H4z"/></svg><span>Às 17h</span></li>
-        <li><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 0h4v1H2zM1 1h1v3H1zM6 1h1v3H6zM3 2h2v2H3zM2 4h1v1H2zM5 4h1v1H5zM2 5h4v1H2zM3 6h2v1H3zM3 7h2v1H3z"/></svg><span>Rua Dois de Julho, 251 - Aurora Trend</span></li>
+        <li><a class="addr" id="map" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Dois%20de%20Julho%2C%20251%20-%20Aurora%20Trend" target="_blank" rel="noopener"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M2 0h4v1H2zM1 1h1v3H1zM6 1h1v3H6zM3 2h2v2H3zM2 4h1v1H2zM5 4h1v1H5zM2 5h4v1H2zM3 6h2v1H3zM3 7h2v1H3z"/></svg><span>Rua Dois de Julho, 251 - Aurora Trend<small>Abrir no mapa</small></span><b class="arrow" aria-hidden="true">›</b></a></li>
       </ul>
-      <a class="btn" id="map" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Dois%20de%20Julho%2C%20251%20-%20Aurora%20Trend" target="_blank" rel="noopener">Abrir no mapa</a>
     </div>
   </div>
 </main>
